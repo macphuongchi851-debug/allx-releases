@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "version": "0.9.329",
+  "minShellVersion": "0.9.309",
+  "publishedAt": "2026-12-13T12:14:38.621Z",
+  "critical": false,
+  "releaseNotes": "v0.9.329 爆款秀商用生产级全链路升级（AI 矩阵/智能分镜/海报工坊/剪映与通用工程导出/合规引擎升级）、重生矩阵音画同步与权限隔离修复、全应用切换保活弹窗与音视频防串扰修复，以及全软件稳定性与安全深度加固。",
+  "hot": {
+    "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.329.allxhot",
+    "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.329.allxhot.sig",
+    "sha256": "b63c22de7d5971da4cf5e896756438011967cb6355578c4d5d22161043391ac3",
+    "bytes": 8861884,
+    "signature": "hbTCCBM0ChoE0Z6UcDObyqhvi/FSf9SczW+blOiJ9lf8tpIdHYbicL/4Q4L0dYrJHJLkCMOmNuZlIiMLikwaAQ=="
+  },
+  "shells": {
+    "darwin-arm64": {
+      "shellVersion": "0.9.329",
+      "url": "https://github.com/macphuongchi851-debug/allx-releases/releases/download/v0.9.329/allx-v0.9.329-mac-arm64.zip",
+      "sigUrl": "https://github.com/macphuongchi851-debug/allx-releases/releases/download/v0.9.329/allx-v0.9.329-mac-arm64.zip.sig",
+      "sha256": "190f00d3a1c3385dddd5775a8ca5d892cdf75fd8d40e73674b603b8d7c2d5dc0",
+      "sha256Signature": "njlzm2DwH5uiWWDl420HjV3Lk2VmO7o3kIEQXvzp5zFmu3AqsoHnpUZk/lp9IoMpEJBE1NNfW4C5IV/UATarCw==",
+      "bytes": 359588265,
+      "signature": "rE5v1ksn/jrYGSqnl0afdsrf97zQku43Fzvy9PEZoaK7IuVx383oN6/SjWv4+pCqjlF9KqIunI1VtgvHI+xRCw=="
+    },
+    "darwin-x64": {
+      "shellVersion": "0.9.329",
+      "url": "https://github.com/macphuongchi851-debug/allx-releases/releases/download/v0.9.329/allx-v0.9.329-mac-x64.zip",
+      "sigUrl": "https://github.com/macphuongchi851-debug/allx-releases/releases/download/v0.9.329/allx-v0.9.329-mac-x64.zip.sig",
+      "sha256": "ccd281d7924b439a37728383c37d20be6c7486d9f84609b7d9bbfbd182fa7945",
+      "sha256Signature": "1mQp6FA/25VVxndaHWhG/hslTyx9Xuvw5/X0v7R+tTlVJlJyXle8fKXPl1Kj1ziSXFDhwInEbVIkAV01ToWpCw==",
+      "bytes": 378942383,
+      "signature": "/eGcAuzP12udUR6eBFgEM6RqZB9+pTTMLDdDFQI49Qx3CMvdj4I2Zun2mSo5ituuXLY4cMFVAl0OFPDiemZ0DA=="
+    },
+    "win32-x64": {
+      "shellVersion": "0.9.329",
+      "url": "https://github.com/macphuongchi851-debug/allx-releases/releases/download/v0.9.329/allx-v0.9.329-Windows-Setup.exe",
+      "sigUrl": "https://github.com/macphuongchi851-debug/allx-releases/releases/download/v0.9.329/allx-v0.9.329-Windows-Setup.exe.sig",
+      "sha256": "0705f6033d80ca856449493d87ad98a9a1266202d46fc619c7fec288c5d93972",
+      "sha256Signature": "DolNQOizNZpQxqeWalMz9VsXeI6SukpU7qiSNZstNYclGYesa+hCvq2Y9d131/XXXMxR7URqUZuvVMjP7Zf6CQ==",
+      "bytes": 395200686,
+      "signature": "DxF5kSNa6hftIc5iRewilJ1DK9JSy2LU3j96dbXxaYhiZNT8dZVjL9KWRChpSI/drxHhar4PYAV5Q4PstPeDCw=="
+    }
+  },
+  "plugins": {
+    "youji": {
+      "version": "1.4.82",
+      "packages": [
+        "@youji/plugin-studio",
+        "@youji/plugin-projects",
+        "@youji/plugin-media",
+        "@youji/plugin-jianying",
+        "@youji/plugin-wechat"
+      ],
+      "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-studio.allxpkg",
+      "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-studio.allxpkg.sig",
+      "sha256": "794284cc9f1687f193d622c4442a17542281497b84e0008a6449806611dc9e3f",
+      "payloadSha256": "97821c465d6e8a17237e48076626dcfb4d09fb35d9ea4552242a520d0e6b9e86",
+      "bytes": 2527124,
+      "signature": "s8VUSBl6oBEVMZ1VvdyZUBawNne2Gbyl1NEVKrkkQPC8K79NRj0ppjQ05t3udzIX0mQprpoPzaT5dOFb2hTwCw=="
+    },
+    "muse": {
+      "version": "1.4.30",
+      "packages": [
+        "@youji/plugin-muse"
+      ],
+      "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-muse.allxpkg",
+      "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-muse.allxpkg.sig",
+      "sha256": "6378fb5ab2072fc6b13b726ce18b7762e32680e7e0b07fce8e67c5829f805a24",
+      "payloadSha256": "3d228ba63fb213281ab832c253296a23baf4480ab278015c2ceea00792084f7e",
+      "bytes": 990206,
+      "signature": "UE1D4NsZ5kiJ1DOMDmC49Qjw4/Cgv+f0qDsTdktgueYJbzM8eqpbubRmmCb+lwaywQ+Fw7ATxgNkOICld3DZDA=="
+    },
+    "rebirth": {
+      "version": "1.0.43",
+      "packages": [
+        "@youji/plugin-rebirth"
+      ],
+      "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-rebirth.allxpkg",
+      "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-rebirth.allxpkg.sig",
+      "sha256": "dec4293572f9fdc6ad081f7059e433bb3c07d34a07563b741830bad4833634d0",
+      "payloadSha256": "f9a5e3de99bc508c7b4a3efa92cbf8865ee57fda2bea6f2d72021fc80524271c",
+      "bytes": 4592153,
+      "signature": "1Yw+pf12tXH7JxcDPieqg8SVKMfBY7CWC2Xrg1w2yITSFcfunT4NpDgRSs/GCBRDFc+byExS/SogbpO6GqQnAg=="
+    },
+    "boomshow": {
+      "version": "1.0.42",
+      "packages": [
+        "@youji/plugin-boomshow"
+      ],
+      "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-boomshow.allxpkg",
+      "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-boomshow.allxpkg.sig",
+      "sha256": "a8ea31751812b394322ff232eb91548af17c96db136edd6e8ae51ace17023292",
+      "payloadSha256": "dc64ac6e58bf1e0012e49197086136c618f2c9c256fc0e3056b294c59e37103e",
+      "bytes": 6446748,
+      "signature": "oNB4EnDbJhT2dJoq+CujIPXJQJKrf/11BJqYg69NYztoiQj+qNJS1YKNchmG8/hDf9htcZ9ATgW2dU3purl8Aw=="
+    },
+    "pod": {
+      "version": "1.0.39",
+      "packages": [
+        "@youji/plugin-pod"
+      ],
+      "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-pod.allxpkg",
+      "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-pod.allxpkg.sig",
+      "sha256": "874154aa625f69a8856248dfd291d4c5716e8b327d9d1d3ca9d8eb5f216136ad",
+      "payloadSha256": "8dd7b20176f983d1593b8714f0caa9c06d83b555bcf25920957f5cb05133cc52",
+      "bytes": 1648380,
+      "signature": "p3S7KXyV3pMAMZG8HrWMQf3jedT+gNfZbPFOddK7XWLypbY+X6SFG4DbyGxBGj9UhGKXESdXukw6Pm0buMzvAA=="
+    },
+    "qingshi": {
+      "version": "1.0.19",
+      "packages": [
+        "@youji/plugin-qingshi"
+      ],
+      "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-qingshi.allxpkg",
+      "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/plugins/youji-qingshi.allxpkg.sig",
+      "sha256": "2c7ba6ba0983ec671386a81c66ae9004ed0fd1e5449c69ffe95c7374c6d50dc8",
+      "payloadSha256": "87ffab623b6295270711812fcfd6050dcbaf7fe5b66318822055898786941fda",
+      "bytes": 928240,
+      "signature": "jj+J3mKl+LpsXAECEfsBtf8EpabCa2Tqzh4AJsCHVNdu45jr+eQdjjrubsx4+v6HoT+1Hs65DpDnfIbXqacWAw=="
+    }
+  },
+  "signature": "9t7LiCPAHdQ7a171VLg8lAQRPeCW993H3LRXD/fN3j9uoaKFAGjdEE6X0B6c+/4oPsFM0k8nypG63SnR33C9Aw=="
+}
