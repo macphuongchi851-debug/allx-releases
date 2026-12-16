@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 1,
+  "namespace": "allx-plugins",
+  "generatedAt": "2026-12-16T16:49:38.190Z",
+  "plugins": [
+    {
+      "id": "youji",
+      "name": "幽记 · 地方怪谈影视工坊",
+      "shortName": "幽记",
+      "version": "1.4.84",
+      "category": "影视长短片工坊",
+      "schemaVersion": 2,
+      "chromeMode": "self-contained",
+      "sidebarMode": "full",
+      "accentColor": "#6366f1",
+      "hasClient": true,
+      "ui": {
+        "chromeMode": "self-contained",
+        "sidebarMode": "full",
+        "accentColor": "#6366f1",
+        "hasClient": true
+      },
+      "requiresFfmpeg": true,
+      "ffmpegApiPrefixes": [
+        "/api/youji",
+        "/api/projects"
+      ],
+      "minHostVersion": "2.0.0",
+      "sdkVersion": 2,
+      "capabilities": [
+        "handoff",
+        "agent-tools",
+        "video-export",
+        "jianying-draft"
+      ],
+      "handoff": {
+        "accepts": [
+          "research_report",
+          "script",
+          "brief"
+        ],
+        "produces": [
+          "script",
+          "video",
+          "brief"
+        ],
+        "requiresFilePath": false,
+        "inboundEvent": "allx:youji-inbound",
+        "buttonLabel": "送往幽记影视创作"
+      },
+      "agent": {
+        "toolPresets": [
+          "youji",
+          "standard"
+        ],
+        "readonlyTools": [
+          "youji_list_projects"
+        ],
+        "promptSummary": "地方志怪与悬疑短片导演工作台：四幕故事剧本、分镜出图、多角色配音与剪映多轨草稿一键直推。"
+      },
+      "commands": [
+        {
+          "id": "youji.open",
+          "pluginId": "youji",
+          "label": "打开幽记影视引擎",
+          "description": "进入九步短片影视创作流水线"
+        }
+      ],
+      "changelog": "接入 Manifest v2、修复覆写宿主主题属性缺陷、完善 FFmpeg 回调与项目定时器 dispose 清理及原生 Agent 工具。",
+      "description": "地方志怪与民俗悬疑短片全链路导演工作台：天涯档案采录、四幕小说与剧本改写、分镜出图、多角色方言评书配音与剪映专业版五轨草稿一键直推。",
+      "filename": "youji-studio.allxpkg",
+      "packageName": "youji-studio.allxpkg",
+      "downloadUrl": "./youji-studio.allxpkg",
+      "sigUrl": "./youji-studio.allxpkg.sig",
+      "entryModule": "@youji/plugin-projects",
+      "clientModule": "@youji/plugin-studio/client",
+      "clientEntryModule": "@youji/plugin-studio",
+      "serverModules": [
+        "@youji/plugin-studio",
+        "@youji/plugin-projects",
+        "@youji/plugin-media",
+        "@youji/plugin-jianying",
+        "@youji/plugin-wechat"
+      ],
+      "routePrefixes": [
+        "/api/youji",
+        "/api/allx/rsi",
+        "/api/allx/folklore/search",
+        "/media"
+      ],
+      "modules": [
+        "@youji/plugin-studio",
+        "@youji/plugin-projects",
+        "@youji/plugin-media",
+        "@youji/plugin-jianying",
+        "@youji/plugin-wechat"
+      ],
+      "fileCount": 46,
+      "uncompressedBytes": 12329330,
+      "packageBytes": 2533331,
+      "packageSha256": "a18d1a3bbeb2ae06294af7231bfe13058475a2ca8e037da56138a2574c1eb3c7",
+      "payloadSha256": "3371080ac9e019e38ec72746cbb7d5cd92e5bc6576c27209367b23a2d6aa2096",
+      "updatedAt": "2026-12-16T16:49:35.892Z"
+    },
+    {
+      "id": "muse",
+      "name": "Muse · 小红书图文与视觉工坊",
+      "shortName": "Muse",
+      "version": "1.4.32",
+      "category": "图文种草工坊",
+      "schemaVersion": 2,
+      "chromeMode": "self-contained",
+      "sidebarMode": "slim",
+      "accentColor": "#ec4899",
+      "hasClient": true,
+      "ui": {
+        "chromeMode": "self-contained",
+        "sidebarMode": "slim",
+        "accentColor": "#ec4899",
+        "hasClient": true
+      },
+      "requiresFfmpeg": false,
+      "minHostVersion": "2.0.0",
+      "sdkVersion": 2,
+      "capabilities": [
+        "handoff",
+        "agent-tools",
+        "visual-gen",
+        "copywriting"
+      ],
+      "handoff": {
+        "accepts": [
+          "research_report",
+          "product_brief",
+          "image",
+          "brief"
+        ],
+        "produces": [
+          "image",
+          "brief",
+          "script"
+        ],
+        "requiresFilePath": false,
+        "inboundEvent": "allx:muse-inbound",
+        "buttonLabel": "送往 Muse 生成种草图文"
+      },
+      "agent": {
+        "toolPresets": [
+          "commerce-hub",
+          "standard",
+          "muse"
+        ],
+        "readonlyTools": [
+          "muse_list_persons"
+        ],
+        "promptSummary": "小红书爆款图文与视觉引擎：人物一致性锁脸、日常照/穿搭模仿与平台合规种草文案生成。"
+      },
+      "commands": [
+        {
+          "id": "muse.open",
+          "pluginId": "muse",
+          "label": "打开 Muse 视觉引擎",
+          "description": "进入小红书人设视觉与种草图文工作台"
+        }
+      ],
+      "changelog": "接入 Manifest v2、修复 theme/change 监听泄漏、热更新自动中止进行中生成任务、极夜深色/纯白浅色适配与原生 Agent 工具。",
+      "description": "小红书爆款图文与人设视觉工作台：档案人物一致性锁脸、日常照、穿搭模仿、作品库与平台合规种草文案一键生成。",
+      "filename": "youji-muse.allxpkg",
+      "packageName": "youji-muse.allxpkg",
+      "downloadUrl": "./youji-muse.allxpkg",
+      "sigUrl": "./youji-muse.allxpkg.sig",
+      "entryModule": "@youji/plugin-muse",
+      "clientModule": "@youji/plugin-muse/client",
+      "clientEntryModule": "@youji/plugin-muse",
+      "serverModules": [
+        "@youji/plugin-muse"
+      ],
+      "routePrefixes": [
+        "/api/muse"
+      ],
+      "modules": [
+        "@youji/plugin-muse"
+      ],
+      "fileCount": 11,
+      "uncompressedBytes": 3334663,
+      "packageBytes": 994169,
+      "packageSha256": "85f2fc3e8d311d346643c5a44e9f9b600f11f662827d297b78fbed073c1a166a",
+      "payloadSha256": "b6fec2d31ed00d9e8af9f1ff7227548e7cb778824f037a44b9219a5c34fab0fd",
+      "updatedAt": "2026-12-16T16:49:36.156Z"
+    },
+    {
+      "id": "rebirth",
+      "name": "重生 · 工业级视频处理工作台",
+      "shortName": "重生",
+      "version": "1.0.45",
+      "category": "视频剪辑与去重",
+      "schemaVersion": 2,
+      "chromeMode": "self-contained",
+      "sidebarMode": "full",
+      "accentColor": "#06b6d4",
+      "hasClient": true,
+      "ui": {
+        "chromeMode": "self-contained",
+        "sidebarMode": "full",
+        "accentColor": "#06b6d4",
+        "hasClient": true
+      },
+      "requiresFfmpeg": true,
+      "ffmpegApiPrefixes": [
+        "/api/rebirth"
+      ],
+      "minHostVersion": "2.0.0",
+      "sdkVersion": 2,
+      "capabilities": [
+        "handoff",
+        "agent-tools",
+        "video-edit",
+        "ffmpeg"
+      ],
+      "handoff": {
+        "accepts": [
+          "video",
+          "file"
+        ],
+        "produces": [
+          "video",
+          "file"
+        ],
+        "requiresFilePath": true,
+        "inboundEvent": "allx:rebirth-inbound",
+        "buttonLabel": "送往重生视频剪辑/去重"
+      },
+      "agent": {
+        "toolPresets": [
+          "commerce-hub",
+          "standard",
+          "rebirth"
+        ],
+        "readonlyTools": [
+          "rebirth_list_files"
+        ],
+        "promptSummary": "本机 FFmpeg 硬件加速视频工作台：视频去重裂变、智能裁剪、多商品矩阵混剪与本地视频直导。"
+      },
+      "commands": [
+        {
+          "id": "rebirth.open",
+          "pluginId": "rebirth",
+          "label": "打开重生视频工作台",
+          "description": "进入 FFmpeg 硬件加速视频剪辑与去重工作台"
+        }
+      ],
+      "changelog": "重生视频工作台安全与稳定性深度升级：强化本地媒体导入与权限隔离边界、优化工作台任务栏联动与快捷键体验；画幅转换实时构图取景、自由裁剪 NLE 快捷键与批量去首尾、去重与混剪引擎提速并加固 10 套皮肤清晰度。",
+      "description": "本机 FFmpeg 硬件加速视频工作台：多平台采集视频查询、裂变去重、智能模糊/裁切比例转换、自由精准裁剪、多商品矩阵混剪与 AI 短视频复刻。",
+      "filename": "youji-rebirth.allxpkg",
+      "packageName": "youji-rebirth.allxpkg",
+      "downloadUrl": "./youji-rebirth.allxpkg",
+      "sigUrl": "./youji-rebirth.allxpkg.sig",
+      "entryModule": "@youji/plugin-rebirth",
+      "clientModule": "@youji/plugin-rebirth/client",
+      "clientEntryModule": "@youji/plugin-rebirth",
+      "serverModules": [
+        "@youji/plugin-rebirth"
+      ],
+      "routePrefixes": [
+        "/api/rebirth"
+      ],
+      "modules": [
+        "@youji/plugin-rebirth"
+      ],
+      "fileCount": 22,
+      "uncompressedBytes": 8207037,
+      "packageBytes": 4592844,
+      "packageSha256": "8e6230a405ddb07b5a5b41324e769b57df4679afb270dc3fc4c0857019bda73a",
+      "payloadSha256": "1e64f9856def7213fcedf239b7d621194efacfa9d07e0c7eea1697837a445def",
+      "updatedAt": "2026-12-16T16:49:36.540Z"
+    },
+    {
+      "id": "boomshow",
+      "name": "BoomShow · 电商爆款短视频工坊",
+      "shortName": "BoomShow",
+      "version": "1.0.45",
+      "category": "电商带货视频",
+      "schemaVersion": 2,
+      "chromeMode": "self-contained",
+      "sidebarMode": "slim",
+      "accentColor": "#f97316",
+      "hasClient": true,
+      "ui": {
+        "chromeMode": "self-contained",
+        "sidebarMode": "slim",
+        "accentColor": "#f97316",
+        "hasClient": true
+      },
+      "requiresFfmpeg": true,
+      "ffmpegApiPrefixes": [
+        "/api/boomshow"
+      ],
+      "minHostVersion": "2.0.0",
+      "sdkVersion": 2,
+      "capabilities": [
+        "handoff",
+        "agent-tools",
+        "video-gen",
+        "jianying-draft"
+      ],
+      "handoff": {
+        "accepts": [
+          "research_report",
+          "product_brief",
+          "image",
+          "video",
+          "brief"
+        ],
+        "produces": [
+          "script",
+          "video",
+          "product_brief"
+        ],
+        "requiresFilePath": false,
+        "inboundEvent": "allx:boomshow-prefill",
+        "buttonLabel": "送往 BoomShow 生成带货脚本"
+      },
+      "agent": {
+        "toolPresets": [
+          "commerce-hub",
+          "standard",
+          "boomshow"
+        ],
+        "readonlyTools": [
+          "boomshow_list_products",
+          "boomshow_audit_script",
+          "boomshow_get_job_status"
+        ],
+        "promptSummary": "AI 电商短视频创作引擎：商品卖点 DNA 提取、带货脚本生成、爆款视频复刻与剪映直推。"
+      },
+      "commands": [
+        {
+          "id": "boomshow.open",
+          "pluginId": "boomshow",
+          "label": "打开 BoomShow 爆款引擎",
+          "description": "进入电商爆款带货视频创作工作台"
+        }
+      ],
+      "changelog": "接入 Manifest v2、修复热更新 SSE 连接与 CSS 泄漏、打通重生视频双向交接、极夜深色/纯白浅色适配与原生 Agent 工具。",
+      "description": "AI 电商短视频创作工坊：带货视频生成、爆款脚本拆解复刻、短剧带货、商品口播合成与剪映草稿一键直推。",
+      "filename": "youji-boomshow.allxpkg",
+      "packageName": "youji-boomshow.allxpkg",
+      "downloadUrl": "./youji-boomshow.allxpkg",
+      "sigUrl": "./youji-boomshow.allxpkg.sig",
+      "entryModule": "@youji/plugin-boomshow",
+      "clientModule": "@youji/plugin-boomshow/client",
+      "clientEntryModule": "@youji/plugin-boomshow",
+      "serverModules": [
+        "@youji/plugin-boomshow"
+      ],
+      "routePrefixes": [
+        "/api/boomshow"
+      ],
+      "modules": [
+        "@youji/plugin-boomshow"
+      ],
+      "fileCount": 179,
+      "uncompressedBytes": 11285143,
+      "packageBytes": 6445814,
+      "packageSha256": "23ec435a07cb91f3c53a7333266c300979fee5a2a0d76779fc8e04357af57f57",
+      "payloadSha256": "7e0c5bbb0c707942d8d0674bf7cd5a5c3365b9a6419c66e550e1523064cb648c",
+      "updatedAt": "2026-12-16T16:49:37.328Z"
+    },
+    {
+      "id": "pod",
+      "name": "POD造物 · 柔性定制与按需印花工坊",
+      "shortName": "POD造物",
+      "version": "1.0.41",
+      "category": "跨境与电商POD",
+      "schemaVersion": 2,
+      "chromeMode": "self-contained",
+      "sidebarMode": "slim",
+      "accentColor": "#8b5cf6",
+      "hasClient": true,
+      "ui": {
+        "chromeMode": "self-contained",
+        "sidebarMode": "slim",
+        "accentColor": "#8b5cf6",
+        "hasClient": true
+      },
+      "requiresFfmpeg": false,
+      "minHostVersion": "2.0.0",
+      "sdkVersion": 2,
+      "capabilities": [
+        "handoff",
+        "agent-tools",
+        "artwork-gen",
+        "mockup-render"
+      ],
+      "handoff": {
+        "accepts": [
+          "research_report",
+          "product_brief",
+          "image",
+          "brief"
+        ],
+        "produces": [
+          "image",
+          "product_brief"
+        ],
+        "requiresFilePath": false,
+        "inboundEvent": "allx:pod-inbound",
+        "buttonLabel": "送往 POD 选品开款"
+      },
+      "agent": {
+        "toolPresets": [
+          "commerce-hub",
+          "standard",
+          "pod"
+        ],
+        "readonlyTools": [
+          "pod_list_artworks"
+        ],
+        "promptSummary": "AI 柔性定制与按需印花引擎：印花图案生成、材质光影样机、300DPI 生产刀版与多平台刊登文案。"
+      },
+      "commands": [
+        {
+          "id": "pod.open",
+          "pluginId": "pod",
+          "label": "打开 POD 柔性定制引擎",
+          "description": "进入 AI 按需印花与样机套版工作台"
+        }
+      ],
+      "changelog": "接入 Manifest v2、极夜深色/纯白浅色主题桥接、后台任务热更新 dispose 清理、双向 Handoff 与原生 Agent 工具。",
+      "description": "AI 柔性定制与按需印花全链路工坊：AI 印花图案裂变、真实褶皱光影样机合成、300DPI 生产刀版导出与 1 对 N 矩阵套版铺货。",
+      "filename": "youji-pod.allxpkg",
+      "packageName": "youji-pod.allxpkg",
+      "downloadUrl": "./youji-pod.allxpkg",
+      "sigUrl": "./youji-pod.allxpkg.sig",
+      "entryModule": "@youji/plugin-pod",
+      "clientModule": "@youji/plugin-pod/client",
+      "clientEntryModule": "@youji/plugin-pod",
+      "serverModules": [
+        "@youji/plugin-pod"
+      ],
+      "routePrefixes": [
+        "/api/pod"
+      ],
+      "modules": [
+        "@youji/plugin-pod"
+      ],
+      "fileCount": 18,
+      "uncompressedBytes": 3255135,
+      "packageBytes": 1649190,
+      "packageSha256": "4c29433868994fa910d3563624f3da171811f5536315230de7197b3b45588aeb",
+      "payloadSha256": "02a24f7a17f698b44a1f2cd485e8237b724d8375a7575ec68db30b076764522c",
+      "updatedAt": "2026-12-16T16:49:37.760Z"
+    },
+    {
+      "id": "qingshi",
+      "name": "青史 · 历史叙事短视频工坊",
+      "shortName": "青史",
+      "version": "1.0.21",
+      "category": "影视长短片工坊",
+      "icon": "📜",
+      "tags": [
+        "史海选题",
+        "四幕博弈",
+        "防穿帮考据",
+        "剪映9轨直推"
+      ],
+      "theme": {
+        "bg": "linear-gradient(135deg, rgba(217, 119, 6, 0.24) 0%, rgba(180, 83, 9, 0.30) 100%)",
+        "border": "rgba(217, 119, 6, 0.45)",
+        "icon": "📜"
+      },
+      "schemaVersion": 2,
+      "chromeMode": "self-contained",
+      "sidebarMode": "full",
+      "accentColor": "#d97706",
+      "hasClient": true,
+      "ui": {
+        "chromeMode": "self-contained",
+        "sidebarMode": "full",
+        "accentColor": "#d97706",
+        "hasClient": true
+      },
+      "requiresFfmpeg": true,
+      "ffmpegApiPrefixes": [
+        "/api/qingshi"
+      ],
+      "minHostVersion": "2.0.0",
+      "sdkVersion": 2,
+      "capabilities": [
+        "handoff",
+        "agent-tools",
+        "video-export",
+        "jianying-draft"
+      ],
+      "handoff": {
+        "accepts": [
+          "research_report",
+          "script",
+          "brief"
+        ],
+        "produces": [
+          "script",
+          "video",
+          "brief"
+        ],
+        "requiresFilePath": false,
+        "inboundEvent": "allx:qingshi-inbound",
+        "buttonLabel": "送往青史叙事创作"
+      },
+      "agent": {
+        "toolPresets": [
+          "commerce-hub",
+          "standard",
+          "youji",
+          "qingshi"
+        ],
+        "readonlyTools": [
+          "qingshi_list_projects"
+        ],
+        "promptSummary": "历史叙事短视频引擎：史料考据整理、叙事脚本、朝代分镜视觉与双轨配音剪映直推。",
+        "skillsDir": "assets/skills"
+      },
+      "commands": [
+        {
+          "id": "qingshi.open",
+          "pluginId": "qingshi",
+          "label": "打开青史叙事工作台",
+          "description": "进入历史叙事短视频创作流水线"
+        }
+      ],
+      "skillsDir": "assets/skills",
+      "changelog": "接入 Manifest v2、极夜深色/纯白浅色主题自适应、标准清理钩子、跨应用交接与原生 Agent 工具。",
+      "description": "历史叙事短视频全链路导演工作台：200+ 历史博弈切片与无痕洗稿、四幕小说（谥号/器物防穿帮考据）、5 大黄金钩子剧本、朝代服化道锁与态势地图分镜、评书双轨配音与剪映多轨草稿一键直推。",
+      "filename": "youji-qingshi.allxpkg",
+      "packageName": "youji-qingshi.allxpkg",
+      "downloadUrl": "./youji-qingshi.allxpkg",
+      "sigUrl": "./youji-qingshi.allxpkg.sig",
+      "entryModule": "@youji/plugin-qingshi",
+      "clientModule": "@youji/plugin-qingshi/client",
+      "clientEntryModule": "@youji/plugin-qingshi",
+      "serverModules": [
+        "@youji/plugin-qingshi"
+      ],
+      "routePrefixes": [
+        "/api/qingshi"
+      ],
+      "modules": [
+        "@youji/plugin-qingshi"
+      ],
+      "fileCount": 31,
+      "uncompressedBytes": 4111148,
+      "packageBytes": 928126,
+      "packageSha256": "20ba46611f7ec7ab8aa3bb1f528995b4f18e9e58f3e290d528b9883dc99c77bc",
+      "payloadSha256": "8d27f415aea364c0f7f230150dac1d3d0b323e96a5909a09b9253194f763430a",
+      "updatedAt": "2026-12-16T16:49:37.942Z"
+    },
+    {
+      "id": "dongjian",
+      "name": "洞见 · 全网机会雷达",
+      "shortName": "洞见",
+      "version": "1.0.8",
+      "category": "机会雷达",
+      "icon": "compass",
+      "tags": [
+        "7日时间轴",
+        "四大赛道",
+        "应用飙升榜",
+        "定时推送"
+      ],
+      "theme": {
+        "bg": "linear-gradient(135deg, rgba(217, 164, 74, 0.22) 0%, rgba(168, 100, 20, 0.28) 100%)",
+        "border": "rgba(217, 164, 74, 0.45)",
+        "icon": "compass"
+      },
+      "schemaVersion": 2,
+      "chromeMode": "self-contained",
+      "sidebarMode": "full",
+      "accentColor": "#d9a44a",
+      "hasClient": true,
+      "ui": {
+        "chromeMode": "self-contained",
+        "sidebarMode": "full",
+        "accentColor": "#d9a44a",
+        "hasClient": true
+      },
+      "requiresFfmpeg": false,
+      "minHostVersion": "2.0.0",
+      "sdkVersion": 2,
+      "capabilities": [
+        "handoff",
+        "schedule-push",
+        "opportunity-radar"
+      ],
+      "handoff": {
+        "accepts": [
+          "brief",
+          "research_report"
+        ],
+        "produces": [
+          "brief",
+          "research_report"
+        ],
+        "requiresFilePath": false,
+        "inboundEvent": "allx:dongjian-inbound",
+        "buttonLabel": "送往洞见对照雷达"
+      },
+      "commands": [
+        {
+          "id": "dongjian.open",
+          "pluginId": "dongjian",
+          "label": "打开洞见机会雷达",
+          "description": "查看今日 7 日跨源信号演进时间轴与 8 大市场飙升榜"
+        }
+      ],
+      "changelog": "「今日一手真实情报」与「飙升榜」新增日/韩/英三语外文应用一键「译为中文」功能，按海外地区分桶均衡翻译并增强韩区/台区游戏类目过滤。",
+      "description": "全网机会与商业趋势雷达：28 源并发采集（含 8 大应用市场非游戏飙升榜与 Shopify 电商应用榜），按 7 日演化时间轴输出微信小程序、AI 应用、出海 SaaS 与电商工具机会，支持每日定时推送与一键立项。",
+      "filename": "youji-dongjian.allxpkg",
+      "packageName": "youji-dongjian.allxpkg",
+      "downloadUrl": "./youji-dongjian.allxpkg",
+      "sigUrl": "./youji-dongjian.allxpkg.sig",
+      "entryModule": "@youji/plugin-dongjian",
+      "clientModule": "@youji/plugin-dongjian/client",
+      "clientEntryModule": "@youji/plugin-dongjian",
+      "serverModules": [
+        "@youji/plugin-dongjian"
+      ],
+      "routePrefixes": [
+        "/api/dongjian"
+      ],
+      "modules": [
+        "@youji/plugin-dongjian"
+      ],
+      "fileCount": 10,
+      "uncompressedBytes": 1889042,
+      "packageBytes": 395150,
+      "packageSha256": "40c808efaa04f3b9ef1a3c4102935882919fa501e2d574d0c2198c88cb20fc23",
+      "payloadSha256": "676e751683f9f07b25aabafa46b6872383e501e1be9f1fcf297ae58275cb9358",
+      "updatedAt": "2026-12-16T16:49:38.082Z"
+    }
+  ]
+}
