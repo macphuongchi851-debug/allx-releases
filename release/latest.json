@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.9.345",
+  "version": "0.9.348",
   "minShellVersion": "0.9.339",
-  "publishedAt": "2026-12-19T12:43:40.209Z",
+  "publishedAt": "2026-12-20T07:31:07.682Z",
   "critical": false,
-  "releaseNotes": "v0.9.345 优化视频成片下载与断线续传，修复任务状态和重复卡片显示问题。重试下载仅取回原任务，不重新生成。",
+  "releaseNotes": "v0.9.348 优化对话排队、长对话稳定性与视频生成体验",
   "hot": {
-    "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.345.allxhot",
-    "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.345.allxhot.sig",
-    "sha256": "deee9e86f531d458f1783a236527969148fcd52f4300a02266b6d4d895ea8d40",
-    "bytes": 11228355,
-    "signature": "59kM06G5rRw6l3F3sEeUjTCFrmVCoDc+3MuRH+JiedYH/nNGIjQaQWBMEmFtJ8U5rsS8la3Z6qi275K+laIlCg=="
+    "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.348.allxhot",
+    "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.348.allxhot.sig",
+    "sha256": "65180a65dc278803f3ad23d5e31dea629cb4353062f0f1845bc2979174585347",
+    "bytes": 11314762,
+    "signature": "oSgbM7wr1miDmXfnyCjoePJoj2jRf1PFJEBlrIeIXeOrJnP20z7z2KMGutNGSbwEWEBVdNrx5Rk6LUFpnhafCQ=="
   },
   "shells": {
     "darwin-arm64": {
@@ -132,5 +132,5 @@
       "signature": "excaHWqct21lSFg37NIcwdE3Hj/JfDz2CM5AzbN8/ULnwQby/0ToNYDgQBd2O0GJCt/pw1OUD8Yz/zGvcd3hAA=="
     }
   },
-  "signature": "VskhO5nqT4XVkAwqEWOPFhcg6ZuzSW6vcPWUe2GE6b08jTp3HTqqqFnBwAxTtcLRBYb/wnxfe/sdGxwVGe8GAw=="
+  "signature": "1KEPqB41a8oZGwO68AmkNYWTZYmN21jVWsUTbf+kKoXzoji3NS1ehAHFlosaM7qkn4s1NFxKApy3+firP37ABA=="
 }
