@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.9.348",
+  "version": "0.9.349",
   "minShellVersion": "0.9.339",
-  "publishedAt": "2026-12-20T07:31:07.682Z",
+  "publishedAt": "2026-12-22T13:34:03.343Z",
   "critical": false,
-  "releaseNotes": "v0.9.348 优化对话排队、长对话稳定性与视频生成体验",
+  "releaseNotes": "v0.9.349 新增本套素材一键保存，并优化对话中本地文件路径的识别与定位",
   "hot": {
-    "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.348.allxhot",
-    "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.348.allxhot.sig",
-    "sha256": "65180a65dc278803f3ad23d5e31dea629cb4353062f0f1845bc2979174585347",
-    "bytes": 11314762,
-    "signature": "oSgbM7wr1miDmXfnyCjoePJoj2jRf1PFJEBlrIeIXeOrJnP20z7z2KMGutNGSbwEWEBVdNrx5Rk6LUFpnhafCQ=="
+    "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.349.allxhot",
+    "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.349.allxhot.sig",
+    "sha256": "61ed6afffda075955ecf2793d6d634f0d51c9ed605a3eca02940820ddd5f0515",
+    "bytes": 11316828,
+    "signature": "r6avZSOFom4GIw5Xj1hwJ5T9T09YDzo19W1ydedzdInplhD6+Sk8Exn1VUkNWjHNnMGMQROQ9T47ddhHY3ylDA=="
   },
   "shells": {
     "darwin-arm64": {
@@ -132,5 +132,5 @@
       "signature": "excaHWqct21lSFg37NIcwdE3Hj/JfDz2CM5AzbN8/ULnwQby/0ToNYDgQBd2O0GJCt/pw1OUD8Yz/zGvcd3hAA=="
     }
   },
-  "signature": "1KEPqB41a8oZGwO68AmkNYWTZYmN21jVWsUTbf+kKoXzoji3NS1ehAHFlosaM7qkn4s1NFxKApy3+firP37ABA=="
+  "signature": "eGu4GCVUhsuj9KtqyoHwenT6JW0XQFeGDtHjV4lv4yvP1SVXri58+3OdGQSVRjvEXnFundkAha8H3Do5G/aHDg=="
 }
