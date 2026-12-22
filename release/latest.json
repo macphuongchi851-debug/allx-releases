@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.9.349",
+  "version": "0.9.350",
   "minShellVersion": "0.9.339",
-  "publishedAt": "2026-12-22T13:34:03.343Z",
+  "publishedAt": "2026-12-22T14:22:18.205Z",
   "critical": false,
-  "releaseNotes": "v0.9.349 新增本套素材一键保存，并优化对话中本地文件路径的识别与定位",
+  "releaseNotes": "v0.9.350 优化本套素材一键保存：可选择保存文件夹，同名文件自动改名不覆盖",
   "hot": {
-    "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.349.allxhot",
-    "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.349.allxhot.sig",
-    "sha256": "61ed6afffda075955ecf2793d6d634f0d51c9ed605a3eca02940820ddd5f0515",
-    "bytes": 11316828,
-    "signature": "r6avZSOFom4GIw5Xj1hwJ5T9T09YDzo19W1ydedzdInplhD6+Sk8Exn1VUkNWjHNnMGMQROQ9T47ddhHY3ylDA=="
+    "url": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.350.allxhot",
+    "sigUrl": "https://raw.githubusercontent.com/macphuongchi851-debug/allx-releases/main/release/hot/allx-hot-v0.9.350.allxhot.sig",
+    "sha256": "ebbf35e3aefddb5fb008b6b0588664c30aacc11e149f2d26f498e10279911d6b",
+    "bytes": 11317753,
+    "signature": "Lp0Fl81pCwnPE1QwFtx1pvMn3/abDACMIf4vrOONAQzY89sGoe5Vo5ak3uLQwQJCO1w2X2C/jVrtdsAvdMvnBw=="
   },
   "shells": {
     "darwin-arm64": {
@@ -132,5 +132,5 @@
       "signature": "excaHWqct21lSFg37NIcwdE3Hj/JfDz2CM5AzbN8/ULnwQby/0ToNYDgQBd2O0GJCt/pw1OUD8Yz/zGvcd3hAA=="
     }
   },
-  "signature": "eGu4GCVUhsuj9KtqyoHwenT6JW0XQFeGDtHjV4lv4yvP1SVXri58+3OdGQSVRjvEXnFundkAha8H3Do5G/aHDg=="
+  "signature": "tJytFbgCLe1dAvMf421hWVPvMIeMv/fJ3ZarT9sQn8I6X1PovIP1YTkCT77eeEhaQjK4BPUgu0vG4DS62K1ZCw=="
 }
