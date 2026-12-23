@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "namespace": "allx-plugins",
-  "generatedAt": "2026-12-18T12:49:32.180Z",
+  "generatedAt": "2026-12-22T16:00:09.955Z",
   "plugins": [
     {
       "id": "youji",
       "name": "幽记 · 地方怪谈影视工坊",
       "shortName": "幽记",
-      "version": "1.4.86",
+      "version": "1.4.87",
       "category": "影视长短片工坊",
       "schemaVersion": 2,
       "chromeMode": "self-contained",
@@ -97,16 +97,16 @@
       ],
       "fileCount": 46,
       "uncompressedBytes": 12350787,
-      "packageBytes": 2532858,
-      "packageSha256": "5655a25cf35a7fa94e78902ed553fcd6b1c9cf38d91d1ec8c6ac2a293b37d5fa",
-      "payloadSha256": "c7156ab77aa36432c2fa6425c2acdbcc65be92d863f6e4ffa82150c46807c46c",
-      "updatedAt": "2026-12-18T12:49:29.549Z"
+      "packageBytes": 2532859,
+      "packageSha256": "2bb05313c1b5e6e4b191eb5cac15e82a56bbdbda5d1563ba9d5c48bb8bd5a700",
+      "payloadSha256": "bccb15df394dc9a0a0aeb67880949c5522f2e0042c3bf5fbd0401dfad5cebdd6",
+      "updatedAt": "2026-12-22T16:00:07.822Z"
     },
     {
       "id": "muse",
       "name": "Muse · 小红书图文与视觉工坊",
       "shortName": "Muse",
-      "version": "1.4.33",
+      "version": "1.4.34",
       "category": "图文种草工坊",
       "schemaVersion": 2,
       "chromeMode": "self-contained",
@@ -184,15 +184,15 @@
       "fileCount": 11,
       "uncompressedBytes": 3337625,
       "packageBytes": 994321,
-      "packageSha256": "acb8fc0da20deb7f79c10fd12e9976f75bc0665601df4bdd2bab9f13c7a8a8f7",
-      "payloadSha256": "f9846aa7756dd45c72b03682aaa294edae88af7ae613087aa8c09aa1a9a0f3fa",
-      "updatedAt": "2026-12-18T12:49:29.859Z"
+      "packageSha256": "e9a033c46df7410715a1ad24f77ecb3d510627cb5a6c40d584c0d97897e304c2",
+      "payloadSha256": "7e3eb64cd602ad117a8c5ba7802cb27c92f1affd0da1cdf1a5c59b7da81c6364",
+      "updatedAt": "2026-12-22T16:00:08.252Z"
     },
     {
       "id": "rebirth",
       "name": "重生 · 工业级视频处理工作台",
       "shortName": "重生",
-      "version": "1.0.47",
+      "version": "1.0.48",
       "category": "视频剪辑与去重",
       "schemaVersion": 2,
       "chromeMode": "self-contained",
@@ -268,17 +268,17 @@
         "@youji/plugin-rebirth"
       ],
       "fileCount": 22,
-      "uncompressedBytes": 8207748,
-      "packageBytes": 4593965,
-      "packageSha256": "5eb2959a79d2e808599c47cf09bc36769ae44ed717842258fa999f2add1da8ff",
-      "payloadSha256": "1440f057800ebb260ebc694a6598b109c87651fe3b07aa485b7ab9b533f64044",
-      "updatedAt": "2026-12-18T12:49:30.230Z"
+      "uncompressedBytes": 8216350,
+      "packageBytes": 4595234,
+      "packageSha256": "7f5a47b5ef002048eee40861565c87012b9a00ecb90408ce7cb0445e8d802124",
+      "payloadSha256": "e92997f94c96ea1ee4676ed55345228fe0601cc8accd7941cc724d88e9e21287",
+      "updatedAt": "2026-12-22T16:00:08.642Z"
     },
     {
       "id": "boomshow",
       "name": "BoomShow · 电商爆款短视频工坊",
       "shortName": "BoomShow",
-      "version": "1.0.47",
+      "version": "1.0.48",
       "category": "电商带货视频",
       "schemaVersion": 2,
       "chromeMode": "self-contained",
@@ -360,17 +360,17 @@
         "@youji/plugin-boomshow"
       ],
       "fileCount": 179,
-      "uncompressedBytes": 11312409,
-      "packageBytes": 6449379,
-      "packageSha256": "45a8a654042a397f4adce75f0750936c9417b4021716f0598b9e338aa5aa6ff8",
-      "payloadSha256": "b836b2a36ac922718ed3372d8092376acbefece7199047b3b7d920b64a3a7c39",
-      "updatedAt": "2026-12-18T12:49:30.883Z"
+      "uncompressedBytes": 11320592,
+      "packageBytes": 6450932,
+      "packageSha256": "9a042fdeb17ad3df37d32c05fa75fe94fbfcfb4d438e64ae7568d75d125e6a3b",
+      "payloadSha256": "27d06989481b205eb3c80ab13431f4c47fe03fb49e9dc7fd125ff4627611e08a",
+      "updatedAt": "2026-12-22T16:00:09.186Z"
     },
     {
       "id": "pod",
       "name": "POD造物 · 柔性定制与按需印花工坊",
       "shortName": "POD造物",
-      "version": "1.0.43",
+      "version": "1.0.44",
       "category": "跨境与电商POD",
       "schemaVersion": 2,
       "chromeMode": "self-contained",
@@ -446,16 +446,16 @@
       ],
       "fileCount": 18,
       "uncompressedBytes": 3261011,
-      "packageBytes": 1649549,
-      "packageSha256": "d2749e879314f477a0f016fd4ca2818ef244a7dad82c4e090787b5cd3e55fdb4",
-      "payloadSha256": "70006e9b3c0a866fd95086ae7bff5782395a8afcccd3a2136914cf0aa55d0c1e",
-      "updatedAt": "2026-12-18T12:49:31.470Z"
+      "packageBytes": 1649550,
+      "packageSha256": "e8b14ca9932a4066ae5b42cd8d2c711c8ad3b73b9850953bd6099daf517b975a",
+      "payloadSha256": "5ef50da2d6272ee574a8fabcb0a5ab7a7aff743126d9782f7813c1ac503c943a",
+      "updatedAt": "2026-12-22T16:00:09.532Z"
     },
     {
       "id": "qingshi",
       "name": "青史 · 历史叙事短视频工坊",
       "shortName": "青史",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "category": "影视长短片工坊",
       "icon": "📜",
       "tags": [
@@ -550,15 +550,15 @@
       "fileCount": 31,
       "uncompressedBytes": 4109911,
       "packageBytes": 928514,
-      "packageSha256": "c2cee3a60d1793273d906aaf95861c3be8ce23b81be9d59441dd7003bea9152b",
-      "payloadSha256": "676dff4d2223b1a453dba0c107e68bde6cb7b1bfbe12890343ec41e764b91727",
-      "updatedAt": "2026-12-18T12:49:31.832Z"
+      "packageSha256": "b71bf8681866b6a6b7c10e50139906efa6578c4bdbd5bb40412248cc5badcdaf",
+      "payloadSha256": "0329130e3ce3322ab2ba04f988178b301696a0b93c164194195523e8124091b5",
+      "updatedAt": "2026-12-22T16:00:09.748Z"
     },
     {
       "id": "dongjian",
       "name": "洞见 · 全网机会雷达",
       "shortName": "洞见",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "category": "机会雷达",
       "icon": "compass",
       "tags": [
@@ -633,9 +633,9 @@
       "fileCount": 10,
       "uncompressedBytes": 1884128,
       "packageBytes": 395362,
-      "packageSha256": "97b8525ce1bf92aea5150d13f35feac55307030c8c3a46ea2fd807952a804e98",
-      "payloadSha256": "989b3f7eef589f7a34a03a0edb2c56018dc846a0322bce090f64b144db6767a9",
-      "updatedAt": "2026-12-18T12:49:32.028Z"
+      "packageSha256": "6023dbebe0b1a7b8a06f5298b2b98c815b707ac794ece363856804a3d5bf96d5",
+      "payloadSha256": "5ceeabfadf8297225fc7d15d22e17307da0053bf941a3e943fc8d09a63fde3b9",
+      "updatedAt": "2026-12-22T16:00:09.868Z"
     }
   ]
 }
